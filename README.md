@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on **Family Recipe Vault**
 
-- 🌱 I’m currently learning **Java, Python, HTML**
+- 🌱 I’m currently learning **ReactJS, Nodesjs, Flask**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
