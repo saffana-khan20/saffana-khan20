@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=saffana-khan20" alt="saffana-khan20" /></a> </p>
 
-- 🔭 I’m currently working on **Family Recipe Vault**
+- 🔭 I have worked on **Family Recipe Vault**
 
 - 🌱 I’m currently learning **ReactJS, Nodesjs, Flask**
 
